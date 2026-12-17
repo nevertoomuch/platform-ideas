@@ -1,0 +1,5 @@
+Options +ExecCGI -Indexes
+DirectoryIndex index.html
+AddHandler wsgi-script .py
+RewriteEngine On
+RewriteRule ^(api|admin)(/.*)?$ /wsgi.py/$1$2 [QSA,PT,L]

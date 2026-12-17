@@ -1,0 +1,13 @@
+/local-test/
+/timeweb-ideas.zip
+/.env
+/.env.*
+.timeweb.json
+secret.key
+*.sqlite3
+*.log
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
